@@ -1,4 +1,7 @@
 node_modules/
 dist/
+**/src/**/*.js
+**/src/**/*.d.ts
+**/src/**/*.js.map
 *.tgz
 .DS_Store
